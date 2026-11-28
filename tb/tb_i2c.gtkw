@@ -1,0 +1,35 @@
+[dumpfile] "tb_i2c.vcd"
+[timestart] 0
+[size] 1600 900
+[treeopen] tb_i2c.
+@200
+-I2C bus
+@28
+tb_i2c.scl
+tb_i2c.sda
+@200
+-Master control
+@28
+tb_i2c.start
+tb_i2c.rw
+@22
+tb_i2c.addr[6:0]
+tb_i2c.data_in[7:0]
+@28
+tb_i2c.busy
+tb_i2c.done
+tb_i2c.ack_error
+@22
+tb_i2c.data_out[7:0]
+@24
+tb_i2c.dut_master.state[3:0]
+@200
+-Slave
+@28
+tb_i2c.slave_addr_match
+tb_i2c.slave_rx_valid
+@22
+tb_i2c.slave_rx[7:0]
+tb_i2c.slave_tx[7:0]
+@24
+tb_i2c.dut_slave.state[2:0]
